@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aarthi G — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-trail"></div>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-name"><span>Aarthi G.</span></div>
+    <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+    <div class="loader-pct" id="loader-pct">0%</div>
+  </div>
+
+  <!-- Animated Background Canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ── NAVIGATION ── -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">Aarthi <span>G.</span></a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certifications">Certs</a></li>
+    </ul>
+    <a href="mailto:aarthigprakash@gmail.com" class="nav-cta">Hire Me</a>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero">
+    <div class="hero-eyebrow"><span id="typed-role">Software Engineer</span> <span class="blink">|</span></div>
+    <h1 class="hero-heading">
+      <span class="line"><span>Aarthi</span></span>
+      <span class="line"><span>G.</span></span>
+    </h1>
+    <div class="hero-sub">
+      <p class="hero-tagline">
+        <strong>B.E. Computer Science</strong> student at Hindusthan Institute of Technology —
+        building scalable Java backends, clean OOP architectures, and thoughtful web interfaces.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-filled">View Projects ↓</a>
+        <a href="mailto:aarthigprakash@gmail.com" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-box"><div class="num">8.2<span>*</span></div><div class="lbl">CGPA</div></div>
+      <div class="stat-box"><div class="num">3<span>+</span></div><div class="lbl">Projects</div></div>
+      <div class="stat-box"><div class="num">2<span>×</span></div><div class="lbl">Internships</div></div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span class="scroll-label">Scroll</span>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section id="about" class="section">
+    <div class="section-label"><span class="section-label-text">00 — About</span><div class="section-label-line"></div></div>
+    <h2 class="section-title reveal">Who I <em>Am</em></h2>
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-monogram">AG</div>
+        <div class="about-badge">Open to Work ✦</div>
+      </div>
+      <div class="about-text reveal reveal-delay-2">
+        <h3>Passionate about building things that matter.</h3>
+        <p>I'm a final-year <strong>Computer Science &amp; Engineering</strong> student at Hindusthan
+          Institute of Technology, Coimbatore, graduating in 2026. My focus is backend development
+          with Java, object-oriented design, and creating applications that solve real problems.</p>
+        <p>I've completed internships in <strong>Java programming</strong> and <strong>web development</strong>,
+          built IoT systems, and have hands-on experience across the full development lifecycle.</p>
+        <p>I'm fluent in <strong>Tamil</strong> and <strong>English</strong>, and thrive in
+          collaborative, growth-oriented environments.</p>
+        <div class="about-contact">
+          <a href="mailto:aarthigprakash@gmail.com"><span class="ico">✉</span>aarthigprakash@gmail.com</a>
+          <a href="tel:+917418779153"><span class="ico">☎</span>+91 74187 79153</a>
+          <a href="#"><span class="ico">⌂</span>Perambalur, Tamil Nadu</a>
+          <a href="#"><span class="ico">in</span>LinkedIn Profile</a>
+          <a href="#"><span class="ico">&lt;/&gt;</span>GitHub Profile</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills" class="section">
+    <div class="section-label"><span class="section-label-text">01 — Skills</span><div class="section-label-line"></div></div>
+    <h2 class="section-title reveal">Technical <em>Arsenal</em></h2>
+    <div class="skills-wrapper reveal">
+      <div class="skill-cell">
+        <div class="skill-cell-num">01</div><h4>Languages</h4>
+        <ul class="skill-list"><li>Java (Primary)</li><li>HTML5</li><li>CSS3</li><li>Basic JavaScript</li></ul>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-cell-num">02</div><h4>Backend</h4>
+        <ul class="skill-list"><li>Java Core</li><li>Spring Boot (Basic)</li><li>REST API Concepts</li><li>OOP Principles</li></ul>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-cell-num">03</div><h4>Database</h4>
+        <ul class="skill-list"><li>MySQL</li><li>CRUD Operations</li><li>ArrayList (In-memory)</li></ul>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-cell-num">04</div><h4>Core Concepts</h4>
+        <ul class="skill-list"><li>Inheritance</li><li>Encapsulation</li><li>Polymorphism</li><li>Abstraction</li></ul>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-cell-num">05</div><h4>Tools &amp; IDEs</h4>
+        <ul class="skill-list"><li>IntelliJ IDEA</li><li>Visual Studio Code</li><li>Postman (Basic)</li><li>Git &amp; Version Control</li></ul>
+      </div>
+      <div class="skill-cell">
+        <div class="skill-cell-num">06</div><h4>IoT &amp; Hardware</h4>
+        <ul class="skill-list"><li>Arduino</li><li>DHT22 Sensors</li><li>Relay Modules</li><li>Real-time Monitoring</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section id="projects" class="section alt-bg">
+    <div class="section-label"><span class="section-label-text">02 — Projects</span><div class="section-label-line"></div></div>
+    <h2 class="section-title reveal">Selected <em>Work</em></h2>
+    <div class="projects-list">
+
+      <div class="project-item reveal">
+        <span class="project-idx">001</span>
+        <div class="project-info">
+          <h3>Hospital Management System</h3>
+          <div class="project-tech-tag"><span>Java</span><span>OOP</span><span>ArrayList</span><span>CRUD</span></div>
+          <p class="project-desc">Console application managing patients, doctors, and appointments with structured data operations.</p>
+          <div class="project-bullets">
+            <ul>
+              <li>Built full CRUD operations across 50+ simulated records using ArrayList collections.</li>
+              <li>Structured with 5+ Java classes following strict OOP design patterns.</li>
+              <li>Implemented inheritance and encapsulation for clean, maintainable code.</li>
+            </ul>
+          </div>
+        </div>
+        <span class="project-expand">+</span>
+      </div>
+
+      <div class="project-item reveal reveal-delay-1">
+        <span class="project-idx">002</span>
+        <div class="project-info">
+          <h3>E-Commerce Website — Dog Products</h3>
+          <div class="project-tech-tag"><span>HTML</span><span>CSS</span><span>Java</span><span>Formspark</span></div>
+          <p class="project-desc">Responsive e-commerce frontend with form validation and integrated customer contact flow.</p>
+          <div class="project-bullets">
+            <ul>
+              <li>Developed responsive multi-page product website with semantic HTML and CSS.</li>
+              <li>Applied Java logic for input handling and client-side form validation.</li>
+              <li>Integrated Formspark for real-time contact form submissions.</li>
+            </ul>
+          </div>
+        </div>
+        <span class="project-expand">+</span>
+      </div>
+
+      <div class="project-item reveal reveal-delay-2">
+        <span class="project-idx">003</span>
+        <div class="project-info">
+          <h3>IoT Smart Temperature Control — Poultry Farms</h3>
+          <div class="project-tech-tag"><span>IoT</span><span>Arduino</span><span>DHT22</span><span>Relay Module</span></div>
+          <p class="project-desc">Embedded IoT system for real-time temperature monitoring and automated climate control.</p>
+          <div class="project-bullets">
+            <ul>
+              <li>Engineered real-time sensor pipeline using Arduino + DHT22 sensors.</li>
+              <li>Automated cooling and misting systems via relay triggers on threshold breaches.</li>
+              <li>Improved environmental control efficiency significantly during testing cycles.</li>
+            </ul>
+          </div>
+        </div>
+        <span class="project-expand">+</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ── -->
+  <section id="experience" class="section">
+    <div class="section-label"><span class="section-label-text">03 — Experience</span><div class="section-label-line"></div></div>
+    <h2 class="section-title reveal">Where I've <em>Worked</em></h2>
+    <div class="exp-grid">
+      <div class="exp-card reveal">
+        <div class="exp-period">JUL – AUG 2024 · 2 MONTHS</div>
+        <h3>Java Programming Intern</h3>
+        <div class="exp-org">SKYPARK ITECH · Coimbatore</div>
+        <ul class="exp-points">
+          <li>Developed Java programs implementing OOP — classes, objects, inheritance, encapsulation.</li>
+          <li>Built CRUD-based mini applications with ArrayList for in-memory data management.</li>
+          <li>Debugged and optimised code to improve correctness and readability.</li>
+          <li>Strengthened problem-solving through structured, hands-on coding tasks.</li>
+        </ul>
+      </div>
+      <div class="exp-card reveal reveal-delay-2">
+        <div class="exp-period">JUL – SEP 2024 · 3 MONTHS</div>
+        <h3>Web Development Intern</h3>
+        <div class="exp-org">AICTE Virtual Internship</div>
+        <ul class="exp-points">
+          <li>Mastered HTML, CSS, and basic JavaScript for web construction.</li>
+          <li>Designed responsive, user-friendly pages following modern UI best practices.</li>
+          <li>Deepened understanding of frontend structure and browser rendering behaviour.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EDUCATION ── -->
+  <section id="education" class="section alt-bg">
+    <div class="section-label"><span class="section-label-text">04 — Education</span><div class="section-label-line"></div></div>
+    <h2 class="section-title reveal">Academic <em>Journey</em></h2>
+    <div class="edu-track reveal">
+      <div class="edu-item">
+        <div class="edu-year">2022 – 2026</div>
+        <div class="edu-level">Bachelor of Engineering</div>
+        <h3>Computer Science &amp; Engineering</h3>
+        <p class="edu-school">Hindusthan Institute of Technology, Coimbatore</p>
+        <div class="edu-score-big">8.2<span>*</span></div>
+        <div class="edu-score-unit">CGPA</div>
+      </div>
+      <div class="edu-item">
+        <div class="edu-year">2021 – 2022</div>
+        <div class="edu-level">HSC · Maths &amp; CS</div>
+        <h3>Higher Secondary Certificate</h3>
+        <p class="edu-school">Little Flower Matric Hr. Sec. School, Perambalur</p>
+        <div class="edu-score-big">87<span>%</span></div>
+        <div class="edu-score-unit">Percentage</div>
+      </div>
+      <div class="edu-item">
+        <div class="edu-year">2019 – 2020</div>
+        <div class="edu-level">SSLC</div>
+        <h3>Secondary School Certificate</h3>
+        <p class="edu-school">Little Flower Matric Hr. Sec. School, Perambalur</p>
+        <div class="edu-score-big">88<span>%</span></div>
+        <div class="edu-score-unit">Percentage</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CERTIFICATIONS ── -->
+  <section id="certifications" class="section">
+    <div class="section-label"><span class="section-label-text">05 — Certifications</span><div class="section-label-line"></div></div>
+    <h2 class="section-title reveal">Achievements &amp; <em>Certs</em></h2>
+    <div class="cert-row">
+      <div class="cert-item reveal">
+        <div class="cert-icon-box">🎓</div>
+        <div><div class="cert-name">Java Full Stack Development</div><div class="cert-by">Pumo Technovation · Coimbatore</div></div>
+        <div class="cert-date">SEP 2025 – JAN 2026</div>
+      </div>
+      <div class="cert-item reveal reveal-delay-1">
+        <div class="cert-icon-box">🏆</div>
+        <div><div class="cert-name">Paper Presentation — ASTRNOVA 2K25</div><div class="cert-by">Coimbatore Institute of Technology</div></div>
+        <div class="cert-date">FEB 2025</div>
+      </div>
+      <div class="cert-item reveal reveal-delay-2">
+        <div class="cert-icon-box">⚡</div>
+        <div><div class="cert-name">Brainstorm — AVANTAA 2024</div><div class="cert-by">Sri Krishna College of Technology</div></div>
+        <div class="cert-date">MAR 2024</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact" class="section alt-bg" style="text-align:center;">
+    <div class="contact-big reveal">Let's <span>Work</span><br>Together.</div>
+    <p class="contact-sub reveal reveal-delay-1">I'm actively looking for entry-level software engineering roles. If you're building something interesting, I'd love to be part of it.</p>
+    <div class="contact-links reveal reveal-delay-2">
+      <a href="mailto:aarthigprakash@gmail.com" class="contact-link">✉ Email Me</a>
+      <a href="tel:+917418779153" class="contact-link">☎ Call Me</a>
+      <a href="#" class="contact-link">in LinkedIn</a>
+      <a href="#" class="contact-link">&lt;/&gt; GitHub</a>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <span class="footer-left">Aarthi G. — Portfolio 2026</span>
+    <span class="footer-right">PERAMBALUR · TAMIL NADU · INDIA</span>
+  </footer>
+
+  <script src="js/cursor.js"></script>
+  <script src="js/loader.js"></script>
+  <script src="js/canvas.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/typing.js"></script>
+  <script src="js/projects.js"></script>
+
+</body>
+</html>
